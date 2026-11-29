@@ -53,7 +53,7 @@ The project focuses on analyzing the following indicators:
 
 ## 7. Project Files
 
-The complete project files and documentation are available here:
+The complete project files, SQL scripts, datasets, and documentation are available here:
 
 [Google Drive - F1 Races Analysis Project](https://drive.google.com/drive/folders/1THU6jcTgEvqMocuEi9HN9zjkHM-f9dc3?usp=drive_link)
 
